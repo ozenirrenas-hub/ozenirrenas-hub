@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm Renas 👋
 
-<!--
-**ozenirrenas-hub/ozenirrenas-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build lightweight **Windows desktop apps**, interactive visual toys, and creative software tools.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⭐ Featured Project
+
+#### [❄️ Kar Masaüstü](https://github.com/ozenirrenas-hub/kar-masaustu)
+Native Windows winter desktop overlay written in **C# (.NET 10 + WPF + SkiaSharp)** with real-time snow physics, folder & window-ledge accumulation, interactive snowmen, a snowplow, a Christmas tree, and a cable car — tuned for 60–300 Hz displays at ~3% CPU (0% when hidden).
+
+[![Kar Masaüstü Preview](https://raw.githubusercontent.com/ozenirrenas-hub/kar-masaustu/main/assets/preview.png)](https://github.com/ozenirrenas-hub/kar-masaustu)
+
+👉 **[Download Latest Release](https://github.com/ozenirrenas-hub/kar-masaustu/releases/latest)**
+
+---
+
+### 🛠️ What I Work With
+
+- **Desktop & Graphics:** C#, .NET, WPF, SkiaSharp, Win32 API
+- **Scripting & Automation:** Python, PowerShell, FFmpeg
+- **Creative & Interactive:** HTML/CSS/Canvas, motion graphics, game prototypes
+
+---
+
+*If you find a project useful or fun, feel free to leave a ⭐ or open an issue with ideas.*
